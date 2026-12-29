@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Лабораторна робота 2 — Макет 2 (Пошук телефону)</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #90ee90;
+      color: #8b4513;
+      font-family: "Comic Sans MS", "Arial", sans-serif;
+    }
+    a {
+      color: #8b4513;
+    }
+    table.main {
+      width: 100%;
+      border-collapse: collapse;
+      border: 3px solid #8b4513;
+    }
+    table.main td {
+      border: 2px solid #8b4513;
+      vertical-align: top;
+      padding: 8px;
+    }
+    td.menu {
+      width: 16%;
+    }
+    td.content {
+      width: 84%;
+    }
+    .menu ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .menu li {
+      margin-bottom: 6px;
+    }
+    .photo-img {
+      width: 150px;
+      height: 200px;
+      border: 3px solid #8b4513;
+      float: left;
+      margin: 10px;
+      background-color: #a8f5a8;
+      color: #8b4513;
+      font-size: 14px;
+    }
+    .clear {
+      clear: both;
+    }
+    h2 {
+      margin-top: 18px;
+      margin-bottom: 4px;
+    }
+    ul, ol {
+      margin-top: 4px;
+    }
+    .info-box, .phone-form-box {
+      margin-top: 14px;
+      padding: 12px;
+      border: 2px solid #8b4513;
+      background-color: #a8f5a8;
+    }
+    .phone-row {
+      margin-bottom: 8px;
+    }
+    .phone-label {
+      display: inline-block;
+      width: 160px;
+      vertical-align: top;
+    }
+    .phone-group {
+      margin: 10px 0;
+    }
+    .phone-group label {
+      display: block;
+      margin-bottom: 4px;
+    }
+    select, input[type="text"], input[type="email"] {
+      border: 2px solid #8b4513;
+      background-color: #f4fff4;
+      color: #8b4513;
+      font-family: inherit;
+      padding: 3px 6px;
+    }
+    .price-input {
+      width: 75px;
+    }
+    .email-input {
+      width: 240px;
+    }
+    .submit-wrap {
+      margin-top: 12px;
+      padding-left: 110px;
+    }
+    .submit-btn {
+      border: 2px solid #8b4513;
+      background-color: #d9d9d9;
+      color: #000000;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      padding: 4px 18px;
+      cursor: pointer;
+    }
+    #phone-result {
+      display: none;
+      margin-top: 12px;
+      padding: 8px;
+      border: 2px dashed #8b4513;
+      background-color: #e6ffe6;
+    }
+  </style>
+</head>
+<body>
+  <table class="main" id="top">
+    <tr>
+      <td class="menu">
+        <ul>
+          <li><a href="#songs">Пісні</a></li>
+          <li><a href="#hobbies">Заняття</a></li>
+          <li><a href="#animals">Тварини</a></li>
+          <li><a href="#plants">Рослини</a></li>
+          <li><a href="#games">Забавки</a></li>
+          <li><a href="#subjects">Предмети</a></li>
+          <li><a href="#atari">ATARI 7800</a></li>
+          <li><a href="#phone-search">Пошук телефону</a></li>
+        </ul>
+      </td>
+      <td class="content">
+        <img src="missing_my_photo.jpg" alt="Моє фото" class="photo-img">
+
+        <h2 id="songs">Улюблені пісні</h2>
+        <ul>
+          <li>Пісня 1</li>
+          <li>Пісня 2</li>
+          <li>Пісня 3</li>
+        </ul>
+
+        <h2 id="hobbies">Улюблені заняття</h2>
+        <ul>
+          <li>Заняття 1</li>
+          <li>Заняття 2</li>
+          <li>Заняття 3</li>
+        </ul>
+
+        <h2 id="animals">Улюблені тварини</h2>
+        <ul>
+          <li>Тварина 1</li>
+          <li>Тварина 2</li>
+          <li>Тварина 3</li>
+        </ul>
+
+        <h2 id="plants">Улюблені рослини</h2>
+        <ul>
+          <li>Рослина 1</li>
+          <li>Рослина 2</li>
+          <li>Рослина 3</li>
+        </ul>
+
+        <h2 id="games">Улюблені комп'ютерні забавки</h2>
+        <ul>
+          <li>Гра 1</li>
+          <li>Гра 2</li>
+          <li>Гра 3</li>
+        </ul>
+
+        <h2 id="subjects">Улюблені предмети</h2>
+        <ol>
+          <li>Веб-технології та веб-дизайн</li>
+          <li>Алгоритми та структури даних</li>
+          <li>Бази даних</li>
+        </ol>
+
+        <div class="clear"></div>
+
+        <h2 id="atari">Карта-зображення ATARI 7800</h2>
+        <p>Натисни на частину фото, щоб перейти до опису нижче.</p>
+
+        <img src="https://i.ibb.co/4g8L3dwt/2026-12-29-22-14-33.png" width="560" height="465" alt="ATARI 7800" usemap="#atarimap" style="border:3px solid #8b4513; display:block;">
+        <map name="atarimap">
+          <area shape="rect" coords="61,199,313,353" href="#console" alt="Консоль ATARI 7800">
+          <area shape="poly" coords="313,74,554,93,537,246,313,195" href="#trakball" alt="Коробка ATARI Trak-Ball">
+          <area shape="circle" coords="347,269,37" href="#psu" alt="Блок живлення">
+        </map>
+
+        <div id="console" class="info-box">
+          <h3>Консоль ATARI 7800</h3>
+          <p>Основна ігрова система з джойстиками та кабелями підключення.</p>
+          <a href="#top">На початок</a>
+        </div>
+
+        <div id="trakball" class="info-box">
+          <h3>ATARI Trak-Ball</h3>
+          <p>Коробка з додатковим контролером-трекболом для консолі.</p>
+          <a href="#top">На початок</a>
+        </div>
+
+        <div id="psu" class="info-box">
+          <h3>Блок живлення та комплектуючі</h3>
+          <p>Адаптер живлення, інструкція та кабелі.</p>
+          <a href="#top">На початок</a>
+        </div>
+
+        <h2 id="phone-search">Я шукаю телефон</h2>
+        <div class="phone-form-box">
+          <form id="phoneForm" action="#" method="post">
+            <div class="phone-row">
+              <label class="phone-label" for="brand">фірми:</label>
+              <select id="brand" name="brand">
+                <option value="">Оберіть фірму-виробника</option>
+                <option value="nokia">Nokia</option>
+                <option value="samsung">Samsung</option>
+                <option value="sony-ericsson">Sony Ericsson</option>
+                <option value="siemens">Siemens</option>
+              </select>
+            </div>
+
+            <div class="phone-row">
+              <label class="phone-label" for="model">модель:</label>
+              <select id="model" name="model">
+                <option value="">Оберіть модель телефону</option>
+                <option value="3310">3310</option>
+                <option value="6230i">6230i</option>
+                <option value="k750i">K750i</option>
+                <option value="c65">C65</option>
+              </select>
+            </div>
+
+            <div class="phone-group">
+              <label>
+                <input type="radio" name="display_type" value="color">
+                з кольоровим дисплеєм
+              </label>
+              <label>
+                <input type="radio" name="display_type" value="bw" checked>
+                з чорно-білим дисплеєм
+              </label>
+            </div>
+
+            <div class="phone-row">
+              <label class="phone-label" for="maxPrice">з ціною, не вищою за*:</label>
+              <input type="text" id="maxPrice" name="max_price" class="price-input" required>
+              <select name="currency" aria-label="Валюта">
+                <option value="eur" selected>євро</option>
+                <option value="uah">грн</option>
+                <option value="usd">USD</option>
+              </select>
+            </div>
+
+            <div class="phone-group">
+              <div>Додаткові вимоги:</div>
+              <label><input type="checkbox" name="features" value="camera"> Вбудована камера</label>
+              <label><input type="checkbox" name="features" value="dictaphone"> Диктофон</label>
+              <label><input type="checkbox" name="features" value="java"> Java-ігри</label>
+              <label><input type="checkbox" name="features" value="organizer"> Органайзер</label>
+              <label><input type="checkbox" name="features" value="polyphony"> Поліфонічні мелодії</label>
+            </div>
+
+            <div class="phone-row">
+              <label class="phone-label" for="userEmail">Моя електронна адреса</label>
+              <input type="email" id="userEmail" name="user_email" class="email-input" required>
+            </div>
+
+            <div class="submit-wrap">
+              <button type="submit" class="submit-btn">Відправити запит</button>
+            </div>
+          </form>
+
+          <div id="phone-result"></div>
+          <a href="#top">На початок</a>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <script>
+    document.getElementById("phoneForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const data = new FormData(this);
+      const features = data.getAll("features").join(", ") || "немає";
+      const box = document.getElementById("phone-result");
+      box.style.display = "block";
+      box.innerHTML =
+        "<strong>Запит сформовано:</strong><br>" +
+        "Фірма: " + (data.get("brand") || "не обрано") + "<br>" +
+        "Модель: " + (data.get("model") || "не обрано") + "<br>" +
+        "Дисплей: " + (data.get("display_type") || "") + "<br>" +
+        "Макс. ціна: " + (data.get("max_price") || "") + " " + (data.get("currency") || "") + "<br>" +
+        "Вимоги: " + features + "<br>" +
+        "Email: " + (data.get("user_email") || "");
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Лабораторна робота 1 — Варіант 10</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #90ee90;
+      color: #8b4513;
+      font-family: "Comic Sans MS", "Arial", sans-serif;
+    }
+    a {
+      color: #8b4513;
+    }
+    table.main {
+      width: 100%;
+      border-collapse: collapse;
+      border: 3px solid #8b4513;
+    }
+    table.main td {
+      border: 2px solid #8b4513;
+      vertical-align: top;
+      padding: 8px;
+    }
+    td.menu {
+      width: 16%;
+    }
+    td.content {
+      width: 84%;
+    }
+    .menu ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .menu li {
+      margin-bottom: 6px;
+    }
+    .photo-img {
+      width: 150px;
+      height: 200px;
+      border: 3px solid #8b4513;
+      float: left;
+      margin: 10px;
+      background-color: #a8f5a8;
+      color: #8b4513;
+      font-size: 14px;
+    }
+    .clear {
+      clear: both;
+    }
+    h2 {
+      margin-top: 18px;
+      margin-bottom: 4px;
+    }
+    ul, ol {
+      margin-top: 4px;
+    }
+    .info-box {
+      margin-top: 14px;
+      padding: 8px;
+      border: 2px solid #8b4513;
+      background-color: #a8f5a8;
+    }
+  </style>
+</head>
+<body>
+  <table class="main" id="top">
+    <tr>
+      <td class="menu">
+        <ul>
+          <li><a href="#songs">Пісні</a></li>
+          <li><a href="#hobbies">Заняття</a></li>
+          <li><a href="#animals">Тварини</a></li>
+          <li><a href="#plants">Рослини</a></li>
+          <li><a href="#games">Забавки</a></li>
+          <li><a href="#subjects">Предмети</a></li>
+          <li><a href="#atari">ATARI 7800</a></li>
+        </ul>
+      </td>
+      <td class="content">
+        <img src="missing_my_photo.jpg" alt="Моє фото" class="photo-img">
+
+        <h2 id="songs">Улюблені пісні</h2>
+        <ul>
+          <li>Пісня 1</li>
+          <li>Пісня 2</li>
+          <li>Пісня 3</li>
+        </ul>
+
+        <h2 id="hobbies">Улюблені заняття</h2>
+        <ul>
+          <li>Заняття 1</li>
+          <li>Заняття 2</li>
+          <li>Заняття 3</li>
+        </ul>
+
+        <h2 id="animals">Улюблені тварини</h2>
+        <ul>
+          <li>Тварина 1</li>
+          <li>Тварина 2</li>
+          <li>Тварина 3</li>
+        </ul>
+
+        <h2 id="plants">Улюблені рослини</h2>
+        <ul>
+          <li>Рослина 1</li>
+          <li>Рослина 2</li>
+          <li>Рослина 3</li>
+        </ul>
+
+        <h2 id="games">Улюблені комп'ютерні забавки</h2>
+        <ul>
+          <li>Гра 1</li>
+          <li>Гра 2</li>
+          <li>Гра 3</li>
+        </ul>
+
+        <h2 id="subjects">Улюблені предмети</h2>
+        <ol>
+          <li>Веб-технології та веб-дизайн</li>
+          <li>Алгоритми та структури даних</li>
+          <li>Бази даних</li>
+        </ol>
+
+        <div class="clear"></div>
+
+        <h2 id="atari">Карта-зображення ATARI 7800</h2>
+        <p>Натисни на частину фото, щоб перейти до опису нижче.</p>
+        
+      <img src="https://i.ibb.co/4g8L3dwt/2026-12-29-22-14-33.png" width="560" height="465" alt="ATARI 7800" usemap="#atarimap" style="border:3px solid #8b4513; display:block;">
+      <map name="atarimap">
+        <area shape="rect" coords="61,199,313,353" href="#console" alt="Консоль ATARI 7800">
+        <area shape="poly" coords="313,74,554,93,537,246,313,195" href="#trakball" alt="Коробка ATARI Trak-Ball">
+        <area shape="circle" coords="347,269,37" href="#psu" alt="Блок живлення">
+      </map>
+    
+
+        <div id="console" class="info-box">
+          <h3>Консоль ATARI 7800</h3>
+          <p>Основна ігрова система з джойстиками та кабелями підключення.</p>
+          <a href="#top">На початок</a>
+        </div>
+
+        <div id="trakball" class="info-box">
+          <h3>ATARI Trak-Ball</h3>
+          <p>Коробка з додатковим контролером-трекболом для консолі.</p>
+          <a href="#top">На початок</a>
+        </div>
+
+        <div id="psu" class="info-box">
+          <h3>Блок живлення та комплектуючі</h3>
+          <p>Адаптер живлення, інструкція та кабелі.</p>
+          <a href="#top">На початок</a>
+        </div>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
